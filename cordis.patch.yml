@@ -1,0 +1,6 @@
+- insert:
+    - id: dsh-feedback-loop
+      name: 'dsh-plugin-work-butler'
+      config:
+        enforceDone: true
+        statePath: ''

@@ -1,0 +1,58 @@
+{
+  "name": "dsh-plugin-work-butler",
+  "version": "1.4.0",
+  "author": "v7nhf6vphb-ops",
+  "license": "MIT",
+  "description": "AI 工作管家：按自定义分类整理任务，查看会话进度、验证记录及模型用量。",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "board.js",
+    "engine.js",
+    "tracking.js",
+    "proof.js",
+    "fusion.js",
+    "meter.js",
+    "upstream.js",
+    "sources.json",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh-CN.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.0",
+    "@deepseek-ai/schemastery": ">=3.0.0"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": "^0.4.0-rc.1"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "task-board"
+  ]
+}

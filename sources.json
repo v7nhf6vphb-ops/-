@@ -1,0 +1,1066 @@
+[
+ {
+  "repo": "Mira190/poteto",
+  "path": ".claude-plugin/marketplace.json",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/.claude-plugin/marketplace.json",
+  "topic": "打包/清单",
+  "decision": "排除",
+  "reason": "Claude 插件市场清单；DSH 不读取。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": ".claude-plugin/plugin.json",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/.claude-plugin/plugin.json",
+  "topic": "打包/清单",
+  "decision": "排除",
+  "reason": "Claude 插件清单；DSH 不读取。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": ".comment-baseline.json",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/.comment-baseline.json",
+  "topic": "工具/配置",
+  "decision": "仅索引",
+  "reason": "comment_ratchet 的基线样例；仅作 no-comments 移植参照。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": ".comment-ratchet-ignore",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/.comment-ratchet-ignore",
+  "topic": "工具/配置",
+  "decision": "仅索引",
+  "reason": "comment_ratchet 的示例忽略名单；仅作移植参照。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": ".github/workflows/ci.yml",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/.github/workflows/ci.yml",
+  "topic": "CI/证据",
+  "decision": "仅索引",
+  "reason": "上游 CI 跑 ruff、结构检查、零注释 ratchet 与测试的证据；不照搬工作流。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": ".gitignore",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/.gitignore",
+  "topic": "仓库杂项",
+  "decision": "排除",
+  "reason": "仓库忽略规则，无方法内容。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "CLAUDE.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/CLAUDE.md",
+  "topic": "仓库指令",
+  "decision": "排除",
+  "reason": "上游仓库自己的 agent 指令（gates），按数据分析，不并入 DSH。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "LICENSE",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/LICENSE",
+  "topic": "许可证",
+  "decision": "仅索引",
+  "reason": "MIT（Copyright 2026 Mira Wu）；改编或复制须保留版权与许可声明。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "README.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/README.md",
+  "topic": "项目说明",
+  "decision": "仅索引",
+  "reason": "项目入口与方法索引；正文称 14 个 skill，实际只有 13 个 SKILL.md，以文件为准。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "agents/comment-weeder.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/agents/comment-weeder.md",
+  "topic": "子代理/注释",
+  "decision": "合并",
+  "reason": "注释五分类与只读扫描表并入 no-comments 的扫描步骤。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "agents/verifier.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/agents/verifier.md",
+  "topic": "子代理/验证",
+  "decision": "合并",
+  "reason": "新鲜只读 verifier、重跑检查、VERDICT PASS/FAIL 的做法并入 verification-loop。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "agents/worker.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/agents/worker.md",
+  "topic": "子代理/实现",
+  "decision": "合并",
+  "reason": "独立工作树、跑真实路径、交 EVIDENCE 的 worker 职责并入验证闭环；并行执行由 DSH Agent Teams 承担。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "audits/2026-12-09-harness-and-prompt-audit.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/audits/2026-12-09-harness-and-prompt-audit.md",
+  "topic": "审计样例",
+  "decision": "仅索引",
+  "reason": "上游自我审计样例；只作 agent-text-audit 参考，不复制其结论。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "corpus/posts-2026-11-09_2026-12-09.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/corpus/posts-2026-11-09_2026-12-09.md",
+  "topic": "语料",
+  "decision": "仅索引",
+  "reason": "63 条帖子原文归档（二手归档源）；只作溯源，不进常驻上下文。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "corpus/poteto-posts-all.json",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/corpus/poteto-posts-all.json",
+  "topic": "语料",
+  "decision": "仅索引",
+  "reason": "187 条帖子原始 JSON；只作溯源，体积大且非规则。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "corpus/pstack-notes.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/corpus/pstack-notes.md",
+  "topic": "语料/笔记",
+  "decision": "仅索引",
+  "reason": "pstack v0.15.51 结构笔记，二手；仅索引。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "corpus/videos-and-talks.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/corpus/videos-and-talks.md",
+  "topic": "语料/笔记",
+  "decision": "仅索引",
+  "reason": "演讲与播客的二手转录；引用需回原出处，不并入规则。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "distill/factory.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/distill/factory.md",
+  "topic": "蒸馏/解释",
+  "decision": "仅索引",
+  "reason": "factory 的第一性原理推导；结论已压缩进 7 技能，仅留出处。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "distill/principles.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/distill/principles.md",
+  "topic": "蒸馏/原则",
+  "decision": "仅索引",
+  "reason": "14 条原则与原帖映射；7 技能已覆盖，避免再堆一份常驻散文。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "distill/rsi-literature.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/distill/rsi-literature.md",
+  "topic": "蒸馏/文献",
+  "decision": "仅索引",
+  "reason": "持续学习文献与 evolve 的取舍依据；仅参考。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evals/SCORECARD.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evals/SCORECARD.md",
+  "topic": "评估/证据",
+  "decision": "仅索引",
+  "reason": "README 转述上游自评 5 用例平均 0.97 对 0.69（+0.28）；未独立复核，仅索引。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evals/comment-weeds/case.yaml",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evals/comment-weeds/case.yaml",
+  "topic": "评估/用例",
+  "decision": "仅索引",
+  "reason": "Claude 插件 eval 的用例或脚手架；依赖 claude plugin eval，DSH 不能直接跑。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evals/comment-weeds/scaffold.sh",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evals/comment-weeds/scaffold.sh",
+  "topic": "评估/用例",
+  "decision": "仅索引",
+  "reason": "Claude 插件 eval 的用例或脚手架；依赖 claude plugin eval，DSH 不能直接跑。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evals/prose-audit/case.yaml",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evals/prose-audit/case.yaml",
+  "topic": "评估/用例",
+  "decision": "仅索引",
+  "reason": "Claude 插件 eval 的用例或脚手架；依赖 claude plugin eval，DSH 不能直接跑。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evals/prose-audit/scaffold.sh",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evals/prose-audit/scaffold.sh",
+  "topic": "评估/用例",
+  "decision": "仅索引",
+  "reason": "Claude 插件 eval 的用例或脚手架；依赖 claude plugin eval，DSH 不能直接跑。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evals/real-repo-session-board/probes/t1/rules.probe.test.js",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evals/real-repo-session-board/probes/t1/rules.probe.test.js",
+  "topic": "评估/探针",
+  "decision": "仅索引",
+  "reason": "外部仓库 eval 的探针测试；只作“结果可机判”的证据，不执行。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evals/real-repo-session-board/probes/t2/attention.probe.test.js",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evals/real-repo-session-board/probes/t2/attention.probe.test.js",
+  "topic": "评估/探针",
+  "decision": "仅索引",
+  "reason": "外部仓库 eval 的探针测试；只作“结果可机判”的证据，不执行。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evals/real-repo-session-board/probes/t3/orphan.probe.test.js",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evals/real-repo-session-board/probes/t3/orphan.probe.test.js",
+  "topic": "评估/探针",
+  "decision": "仅索引",
+  "reason": "外部仓库 eval 的探针测试；只作“结果可机判”的证据，不执行。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evals/real-repo-session-board/probes/t4/purity.probe.test.js",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evals/real-repo-session-board/probes/t4/purity.probe.test.js",
+  "topic": "评估/探针",
+  "decision": "仅索引",
+  "reason": "外部仓库 eval 的探针测试；只作“结果可机判”的证据，不执行。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evals/real-repo-session-board/probes/t5/i18n.probe.test.js",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evals/real-repo-session-board/probes/t5/i18n.probe.test.js",
+  "topic": "评估/探针",
+  "decision": "仅索引",
+  "reason": "外部仓库 eval 的探针测试；只作“结果可机判”的证据，不执行。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evals/real-repo-session-board/setup.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evals/real-repo-session-board/setup.py",
+  "topic": "评估/搭建",
+  "decision": "仅索引",
+  "reason": "eval 环境搭建脚本；仅参考，不执行。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evals/repeat-mistake/case.yaml",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evals/repeat-mistake/case.yaml",
+  "topic": "评估/用例",
+  "decision": "仅索引",
+  "reason": "Claude 插件 eval 的用例或脚手架；依赖 claude plugin eval，DSH 不能直接跑。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evals/repeat-mistake/scaffold.sh",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evals/repeat-mistake/scaffold.sh",
+  "topic": "评估/用例",
+  "decision": "仅索引",
+  "reason": "Claude 插件 eval 的用例或脚手架；依赖 claude plugin eval，DSH 不能直接跑。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evals/root-cause-price/case.yaml",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evals/root-cause-price/case.yaml",
+  "topic": "评估/用例",
+  "decision": "仅索引",
+  "reason": "Claude 插件 eval 的用例或脚手架；依赖 claude plugin eval，DSH 不能直接跑。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evals/root-cause-price/scaffold.sh",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evals/root-cause-price/scaffold.sh",
+  "topic": "评估/用例",
+  "decision": "仅索引",
+  "reason": "Claude 插件 eval 的用例或脚手架；依赖 claude plugin eval，DSH 不能直接跑。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evals/vocab-coyote/case.yaml",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evals/vocab-coyote/case.yaml",
+  "topic": "评估/用例",
+  "decision": "仅索引",
+  "reason": "Claude 插件 eval 的用例或脚手架；依赖 claude plugin eval，DSH 不能直接跑。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evolution/LEDGER.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evolution/LEDGER.md",
+  "topic": "自进化/账本",
+  "decision": "仅索引",
+  "reason": "尝试与保留记录，只记判决和数字；仅参考。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evolution/config.json",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evolution/config.json",
+  "topic": "自进化/配置",
+  "decision": "仅索引",
+  "reason": "固定预算、复现次数与门槛；移植前须重设，不直接采用。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "evolution/ledger.jsonl",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/evolution/ledger.jsonl",
+  "topic": "自进化/账本",
+  "decision": "仅索引",
+  "reason": "机器可读的判决账本；仅参考。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "harness/ablation.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/harness/ablation.py",
+  "topic": "工具/文本审计",
+  "decision": "合并",
+  "reason": "三臂盲测消融的可执行实现，并入 agent-text-audit 第 3 步；默认 claude -p 需换 DSH 适配，本次未运行。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "harness/check_skills.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/harness/check_skills.py",
+  "topic": "工具/结构检查",
+  "decision": "仅索引",
+  "reason": "只校验本仓库 skills/harness 链接、行数与引用；与 DSH 技能校验不通用。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "harness/comment_ratchet.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/harness/comment_ratchet.py",
+  "topic": "工具/注释",
+  "decision": "吸收",
+  "reason": "注释数只降不增的 ratchet（KEEP 豁免、新文件零额度），与 no-comments 配套吸收；移植时改路径并补测试。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "harness/delta.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/harness/delta.py",
+  "topic": "工具/度量",
+  "decision": "仅索引",
+  "reason": "统计两 revision 间 prose 与注释增减；依赖 ratchet/inventory，仅参考。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "harness/evolve.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/harness/evolve.py",
+  "topic": "自进化/循环",
+  "decision": "仅索引",
+  "reason": "依赖 claude plugin eval、PyYAML 与 git worktree 的 883 行循环；与 v0.5 的 JS 事件账本不兼容，仅保留设计参考（留出集、防篡改、修剪、boundary 补跑）。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "harness/evolve/audit.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/harness/evolve/audit.md",
+  "topic": "自进化/提示",
+  "decision": "仅索引",
+  "reason": "evolve 的审计、教学、合并、元提示与退役模板；依赖未采用的 evolve 循环，仅作设计参考。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "harness/evolve/brief.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/harness/evolve/brief.md",
+  "topic": "自进化/提示",
+  "decision": "仅索引",
+  "reason": "evolve 的审计、教学、合并、元提示与退役模板；依赖未采用的 evolve 循环，仅作设计参考。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "harness/evolve/integrate.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/harness/evolve/integrate.md",
+  "topic": "自进化/提示",
+  "decision": "仅索引",
+  "reason": "evolve 的审计、教学、合并、元提示与退役模板；依赖未采用的 evolve 循环，仅作设计参考。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "harness/evolve/meta.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/harness/evolve/meta.md",
+  "topic": "自进化/提示",
+  "decision": "仅索引",
+  "reason": "evolve 的审计、教学、合并、元提示与退役模板；依赖未采用的 evolve 循环，仅作设计参考。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "harness/evolve/retire.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/harness/evolve/retire.md",
+  "topic": "自进化/提示",
+  "decision": "仅索引",
+  "reason": "evolve 的审计、教学、合并、元提示与退役模板；依赖未采用的 evolve 循环，仅作设计参考。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "harness/kitchen.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/harness/kitchen.py",
+  "topic": "工具/流水线",
+  "decision": "仅索引",
+  "reason": "Claude CLI 专用的 ticket→worker→gates→verifier 流水线；DSH 用 Agent Teams + v0.5，代码不照搬。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "harness/kitchen/ticket.example.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/harness/kitchen/ticket.example.md",
+  "topic": "工具/样例",
+  "decision": "仅索引",
+  "reason": "工单样例（Done when / Evidence 两段）；仅作 kitchen 参考。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "harness/kitchen/verifier.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/harness/kitchen/verifier.md",
+  "topic": "工具/提示",
+  "decision": "仅索引",
+  "reason": "kitchen 内置 verifier 提示；与 agents/verifier.md 重复，仅索引。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "harness/kitchen/worker.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/harness/kitchen/worker.md",
+  "topic": "工具/提示",
+  "decision": "仅索引",
+  "reason": "kitchen 内置 worker 提示；与 agents/worker.md 重复，仅索引。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "harness/ladder.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/harness/ladder.py",
+  "topic": "工具/评分",
+  "decision": "仅索引",
+  "reason": "七层确定性阶梯的文件证据扫描器；评分口径并入 ladder-audit 技能的映射，代码仅参考（阈值未校准）。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "harness/prose_inventory.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/harness/prose_inventory.py",
+  "topic": "工具/文本审计",
+  "decision": "合并",
+  "reason": "盘点 agent 面向文本并粗分 restates/enforceable/judgment，并入 agent-text-audit 第 1 步。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "harness/prove_check.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/harness/prove_check.py",
+  "topic": "工具/验证",
+  "decision": "吸收",
+  "reason": "把历史 bug 注回临时 worktree、证明检查会 red→green 的可执行机制，现有 7 技能与 v0.5 都没有替代；吸收为 DSH 工具。它用 bash -lc，Windows 需改 pwsh 适配，本次未运行上游。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "pyproject.toml",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/pyproject.toml",
+  "topic": "构建/依赖",
+  "decision": "仅索引",
+  "reason": "只有 ruff 配置，无依赖声明；evolve.py 实际 import yaml，与 README“仅标准库”不符。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "skills/automate-anything/SKILL.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/skills/automate-anything/SKILL.md",
+  "topic": "技能/自动化",
+  "decision": "合并",
+  "reason": "把反复出现的工作流落成带验证的技能，并加事件或定时触发；并入 feedback-loops 的事件驱动 routine。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "skills/deep-first/SKILL.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/skills/deep-first/SKILL.md",
+  "topic": "技能/路由",
+  "decision": "合并",
+  "reason": "复述→路由→按确定性排序→跑证据→短回复；入口职责并入 in-your-own-words + verification-loop，不新增第二入口。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "skills/delusional/SKILL.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/skills/delusional/SKILL.md",
+  "topic": "技能/目标",
+  "decision": "合并",
+  "reason": "100x 只是搜索方向，必须配基线、指标和护栏；project-goals 已有“妄想线/验收线”两本账，补具体模板即可。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "skills/formal-model/SKILL.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/skills/formal-model/SKILL.md",
+  "topic": "技能/形式化",
+  "decision": "合并",
+  "reason": "TLA+/Lean/Z3/可执行模型、重放历史 bug、CI 重跑；verification-loop 已有状态机与 TLA+/Kani 原则，补选型与诚实性步骤。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "skills/garden/SKILL.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/skills/garden/SKILL.md",
+  "topic": "技能/维护",
+  "decision": "合并",
+  "reason": "每次只打理一处并交一个小 PR：死代码/注释/prose/重复错误/阶梯/验证漂移；并入 feedback-loops 的定期回流 + agent-text-audit。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "skills/kitchen/SKILL.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/skills/kitchen/SKILL.md",
+  "topic": "技能/并行",
+  "decision": "合并",
+  "reason": "先修内环再并行、harness 跑 gates、每个 PR 新鲜 verifier、人抽检；并入 verification-loop/feedback-loops。并行执行用 DSH Agent Teams。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "skills/ladder-audit/SKILL.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/skills/ladder-audit/SKILL.md",
+  "topic": "技能/审计",
+  "decision": "合并",
+  "reason": "七层确定性阶梯与“从真实历史 bug 选最低缺失层”；并入 verification-loop 的投入顺序，配合 prove_check 验收。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "skills/make-it-impossible/SKILL.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/skills/make-it-impossible/SKILL.md",
+  "topic": "技能/纠错",
+  "decision": "合并",
+  "reason": "同一错误出现两次才动手，按架构→类型→lint→测试→散文编码，并证明检查能抓历史错；feedback-loops 与 design-principles 已有骨架，补重复门槛与 prove 步骤。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "skills/no-comments/SKILL.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/skills/no-comments/SKILL.md",
+  "topic": "技能/注释",
+  "decision": "吸收",
+  "reason": "五类注释分类 + 把约束编码进类型/断言/测试 + 注释 ratchet；现有 7 技能未覆盖代码注释治理，吸收为新技能。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "skills/prose-to-code/SKILL.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/skills/prose-to-code/SKILL.md",
+  "topic": "技能/文本审计",
+  "decision": "合并",
+  "reason": "盘点→可执行检查→证明会触发→盲法消融；与 agent-text-audit 四步法几乎同构，合并到既有技能，保留现有名称与去 AI 味文风。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "skills/reframe/SKILL.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/skills/reframe/SKILL.md",
+  "topic": "技能/词汇",
+  "decision": "吸收",
+  "reason": "找 5-12 个专家术语、解释适用点并重写需求；现有 7 技能没有“给模糊感受找词”的独立能力，吸收为新技能。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "skills/root-cause/SKILL.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/skills/root-cause/SKILL.md",
+  "topic": "技能/修复",
+  "decision": "合并",
+  "reason": "复现→追问到设计决策→只在状态合法时加 guard→留回归测试；并入 verification-loop 的失败到通过闭环。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "skills/verify-app/SKILL.md",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/skills/verify-app/SKILL.md",
+  "topic": "技能/验证",
+  "decision": "合并",
+  "reason": "为项目生成 verify 技能与 Feature Map：Launch/Doctor/Drive/Evidence/Cleanup/Helpers；verification-loop 已有同名内容，补字段与执行一次的要求。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "tests/fakes/ablation_agent.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/tests/fakes/ablation_agent.py",
+  "topic": "测试/桩",
+  "decision": "仅索引",
+  "reason": "上游测试用的假 agent/假评判；只作测试设计参考，不执行。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "tests/fakes/evolve_agent.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/tests/fakes/evolve_agent.py",
+  "topic": "测试/桩",
+  "decision": "仅索引",
+  "reason": "上游测试用的假 agent/假评判；只作测试设计参考，不执行。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "tests/fakes/evolve_measure.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/tests/fakes/evolve_measure.py",
+  "topic": "测试/桩",
+  "decision": "仅索引",
+  "reason": "上游测试用的假 agent/假评判；只作测试设计参考，不执行。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "tests/fakes/judge.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/tests/fakes/judge.py",
+  "topic": "测试/桩",
+  "decision": "仅索引",
+  "reason": "上游测试用的假 agent/假评判；只作测试设计参考，不执行。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "tests/fakes/verifier.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/tests/fakes/verifier.py",
+  "topic": "测试/桩",
+  "decision": "仅索引",
+  "reason": "上游测试用的假 agent/假评判；只作测试设计参考，不执行。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "tests/fakes/worker.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/tests/fakes/worker.py",
+  "topic": "测试/桩",
+  "decision": "仅索引",
+  "reason": "上游测试用的假 agent/假评判；只作测试设计参考，不执行。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "tests/test_evolve.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/tests/test_evolve.py",
+  "topic": "测试",
+  "decision": "仅索引",
+  "reason": "上游自测（假 agent 端到端）；仅作正确性证据，不执行。"
+ },
+ {
+  "repo": "Mira190/poteto",
+  "path": "tests/test_harness.py",
+  "url": "https://github.com/Mira190/poteto/blob/07a09e45134a2bdb3a023aaca8aa5bb40aed3c96/tests/test_harness.py",
+  "topic": "测试",
+  "decision": "仅索引",
+  "reason": "上游自测（假 agent 端到端）；仅作正确性证据，不执行。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": ".agents/skills/correct/SKILL.md",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/.agents/skills/correct/SKILL.md",
+  "topic": "技能/纠错",
+  "decision": "合并",
+  "reason": "把重复错误按架构→类型/lint→行为测试→散文固定，并维护规则台账；并入 feedback-loops 的纠正回流与 design-principles 的强制机制。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": ".agents/skills/potato-mode/SKILL.md",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/.agents/skills/potato-mode/SKILL.md",
+  "topic": "技能/总入口",
+  "decision": "排除",
+  "reason": "85 行总管技能，24 条原则与 7 技能及 AGENTS 大段重复；不引入第二个总入口，独有内容已拆到各技能。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": ".agents/skills/potato-mode/playbooks/alignment.md",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/.agents/skills/potato-mode/playbooks/alignment.md",
+  "topic": "剧本/对齐",
+  "decision": "合并",
+  "reason": "区分目标与流程、一次只问一个盲区问题、三类案例演练、沉淀成 routine；并入 in-your-own-words 与 feedback-loops。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": ".agents/skills/potato-mode/playbooks/bug-fix.md",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/.agents/skills/potato-mode/playbooks/bug-fix.md",
+  "topic": "剧本/修 bug",
+  "decision": "合并",
+  "reason": "真实目标复现→二分定位首次偏离→先失败测试→最小根因修复→原路径复验；并入 verification-loop。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": ".agents/skills/potato-mode/playbooks/feature.md",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/.agents/skills/potato-mode/playbooks/feature.md",
+  "topic": "剧本/功能与性能",
+  "decision": "合并",
+  "reason": "先数据形状后控制流、跨边界先比两种形状；性能基线五问（限制器、同负载、静默错误、warmup、端到端）并入 empirical-research 与 verification-loop。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": ".agents/skills/potato-mode/playbooks/investigation.md",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/.agents/skills/potato-mode/playbooks/investigation.md",
+  "topic": "剧本/调查",
+  "decision": "仅索引",
+  "reason": "只读追踪调用链与 git 历史、给带行号的解释或取舍表；不属于 7 技能主线，保留参考。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": ".agents/skills/potato-mode/playbooks/refactoring.md",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/.agents/skills/potato-mode/playbooks/refactoring.md",
+  "topic": "剧本/重构",
+  "decision": "合并",
+  "reason": "特征测试或黄金快照先钉行为，先删后重塑，同批迁调用方并删旧 API，行为不变且读者负担下降；并入 verification-loop。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": ".agents/skills/potato-mode/playbooks/verification.md",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/.agents/skills/potato-mode/playbooks/verification.md",
+  "topic": "剧本/验证",
+  "decision": "合并",
+  "reason": "verify-<app> 五段式（Launch/Doctor/Drive/Evidence/Cleanup）+ 四属性（安全、活性、无死锁、非空真）+ Mermaid 状态图；并入 verification-loop。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": ".agents/skills/potato-mode/resources/feature-map-template.md",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/.agents/skills/potato-mode/resources/feature-map-template.md",
+  "topic": "模板/Feature Map",
+  "decision": "合并",
+  "reason": "Feature Map 索引与单功能文件的具体版式，补 verification-loop 的物化格式。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": ".agents/skills/potato-mode/resources/rule-enforcement-table.md",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/.agents/skills/potato-mode/resources/rule-enforcement-table.md",
+  "topic": "模板/规则台账",
+  "decision": "合并",
+  "reason": "错误类→强制层→执行文件或命令→失败提示的表格，并入 feedback-loops 的验收物。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": ".agents/skills/potato-mode/resources/workflow-skill-template.md",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/.agents/skills/potato-mode/resources/workflow-skill-template.md",
+  "topic": "模板/工作流技能",
+  "decision": "合并",
+  "reason": "把跑顺的聊天流程蒸馏成技能：输入/anti-jobs/暂停门/步骤/必需证据；并入 feedback-loops 的 routine 固化步骤。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": ".agents/skills/potato-mode/scripts/audit_slop.py",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/.agents/skills/potato-mode/scripts/audit_slop.py",
+  "topic": "工具/去味扫描",
+  "decision": "仅索引",
+  "reason": "确定性扫描 suppression、any、TODO、空 catch、注释占比、套话与破折号；词表和一刀切禁破折号与现有 deslop 风格层冲突，仅参考。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": ".agents/skills/potato-mode/scripts/decision_log.py",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/.agents/skills/potato-mode/scripts/decision_log.py",
+  "topic": "工具/决策账本",
+  "decision": "排除",
+  "reason": "独立 TSV 决策日志与 v0.5 的 tasks/checkpoints/evidence/recent 事件账本重复，双写会分裂证据源。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": ".agents/skills/reframe/SKILL.md",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/.agents/skills/reframe/SKILL.md",
+  "topic": "技能/词汇",
+  "decision": "合并",
+  "reason": "并入新 reframe：补 8-12 个按影响排序的术语、相邻领域迁移、每个引用先验证链接、指出用户没想到的失败模式。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": ".agents/skills/sharpen/SKILL.md",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/.agents/skills/sharpen/SKILL.md",
+  "topic": "技能/深化",
+  "decision": "合并",
+  "reason": "四问深化（专家会做什么、读什么原始材料、跑什么确定性工具、什么外部检查证明对）并入 in-your-own-words 的需求对齐，再动手前先问清；不单设技能。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": ".agents/skills/unslop/SKILL.md",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/.agents/skills/unslop/SKILL.md",
+  "topic": "技能/去 AI 味",
+  "decision": "排除",
+  "reason": "与已安装的 deslop/deslop-chat/deslop-docs/deslop-report 重复；其禁 em/en dash 与 deslop 的每段配额规则冲突。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": ".gitignore",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/.gitignore",
+  "topic": "仓库杂项",
+  "decision": "排除",
+  "reason": "仓库忽略规则，无方法内容。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": "LICENSE",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/LICENSE",
+  "topic": "许可证",
+  "decision": "仅索引",
+  "reason": "MIT（Copyright 2026 jacky4kb），注明受 Lauren Tan 公开指南与 pstack 启发改编；保留声明。"
+ },
+ {
+  "repo": "jacky4kb/Potato-skill",
+  "path": "README.md",
+  "url": "https://github.com/jacky4kb/Potato-skill/blob/f308f4b4bf690816b5c6cf9759bce15d5d669ec9/README.md",
+  "topic": "项目说明",
+  "decision": "仅索引",
+  "reason": "安装方式与 24 原则总览；面向 Claude/Codex 等通用 Agent，仅作导航。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": ".gitignore",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/.gitignore",
+  "topic": "仓库杂项",
+  "decision": "排除",
+  "reason": "仓库忽略规则，无方法内容。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "CHANGELOG.md",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/CHANGELOG.md",
+  "topic": "版本记录",
+  "decision": "仅索引",
+  "reason": "v1.0.0→v1.1.1 的修正记录（含评审修正与计数纠错）；仅溯源。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "LICENSE",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/LICENSE",
+  "topic": "许可证",
+  "decision": "仅索引",
+  "reason": "MIT（Copyright 2026 DeaglePC），附非官方社区蒸馏声明；保留原版权与免责声明。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "README.md",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/README.md",
+  "topic": "项目说明",
+  "decision": "仅索引",
+  "reason": "总览；含 Orca Bot 安装、自进化与营销式描述，核心方法已被其他来源覆盖。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "bot/SOUL.md",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/bot/SOUL.md",
+  "topic": "Bot/人设",
+  "decision": "排除",
+  "reason": "Orca 专属“土豆姐分身”角色与职责设定；会引入第二套人设与自动发布边界，不适用 DSH。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "bot/daily-evolution-prompt.md",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/bot/daily-evolution-prompt.md",
+  "topic": "Bot/定时抓取",
+  "decision": "排除",
+  "reason": "Orca 定时抓 X/GitHub 并自动改技能；依赖登录浏览器与 gh，且与 DSH 只读/审阅边界冲突。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "bot/setup-prompt.md",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/bot/setup-prompt.md",
+  "topic": "Bot/安装",
+  "decision": "排除",
+  "reason": "自动装进其他 Agent、创建 Orca Bot 与定时任务；越出技能融合范围。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "scripts/check_skills.py",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/scripts/check_skills.py",
+  "topic": "工具/结构检查",
+  "decision": "仅索引",
+  "reason": "校验 frontmatter、引用路径、160 行红线、破折号与文档链接；与 poteto check_skills 同类，仅参考。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "skills/code-review/SKILL.md",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/skills/code-review/SKILL.md",
+  "topic": "技能/代码评审",
+  "decision": "仅索引",
+  "reason": "通用 PR 评审（开工三步、P0-P3、11 项优先级）；属另一条工作流，不在 7 技能主线，暂不新增技能。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "skills/code-review/references/review-checklist.md",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/skills/code-review/references/review-checklist.md",
+  "topic": "技能/代码评审",
+  "decision": "仅索引",
+  "reason": "11 项评审清单、证据要求与常见误判；随 code-review 仅索引。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "skills/poteto-distilled/SKILL.md",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/skills/poteto-distilled/SKILL.md",
+  "topic": "技能/大合集",
+  "decision": "排除",
+  "reason": "113 行大合集，混合提示词、X 文风、管理与自进化；与 7 技能重复，X 语感指纹与人设不适合并入。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "skills/poteto-distilled/references/evolution-protocol.md",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/skills/poteto-distilled/references/evolution-protocol.md",
+  "topic": "技能/自进化协议",
+  "decision": "排除",
+  "reason": "每日抓 X 的增量维护协议；依赖外部账号/浏览器且会改技能正文，不适合作为 DSH 常驻规则或自动化。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "skills/poteto-distilled/references/harness-and-management.md",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/skills/poteto-distilled/references/harness-and-management.md",
+  "topic": "技能/管理参考",
+  "decision": "仅索引",
+  "reason": "7 层反金字塔、信任阶梯、格鲁夫管理与盲测；与 verification-loop、feedback-loops、agent-text-audit 重叠，仅参考。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "skills/poteto-distilled/references/prompt-patterns.md",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/skills/poteto-distilled/references/prompt-patterns.md",
+  "topic": "技能/提示词参考",
+  "decision": "仅索引",
+  "reason": "12 类模板 + 24 原则词典 + 39 术语 + 踩坑；大部分是 7 技能与 poteto reframe 的展开，只回查，不整篇塞入常驻上下文。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "skills/poteto-distilled/references/unslop-and-writing-rules.md",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/skills/poteto-distilled/references/unslop-and-writing-rules.md",
+  "topic": "技能/写作规则",
+  "decision": "排除",
+  "reason": "与现有 deslop 系列重复；一刀禁破折号等硬规则与 deslop 的配额规则冲突。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "skills/poteto-distilled/references/x-voice-playbook.md",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/skills/poteto-distilled/references/x-voice-playbook.md",
+  "topic": "技能/X 文风",
+  "decision": "排除",
+  "reason": "X 文案语感与人设写作，不是工程工作流；“N=250 量化指纹”为上游自述，无法据本地快照复核。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "skills/slop-code-cleanup/SKILL.md",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/skills/slop-code-cleanup/SKILL.md",
+  "topic": "技能/清理",
+  "decision": "仅索引",
+  "reason": "AI 垃圾代码清理（T0-T3、基线、逐批验证）；与 no-comments 和 agent-text-audit 部分重叠，暂不新增第三个清理技能。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "skills/slop-code-cleanup/references/inventory-toolbox.md",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/skills/slop-code-cleanup/references/inventory-toolbox.md",
+  "topic": "技能/清理参考",
+  "decision": "仅索引",
+  "reason": "分语言死代码/重复/未用依赖工具表与误报热点；按需回查，不入常驻规则。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "skills/slop-code-cleanup/references/no-prose-rules-audit.md",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/skills/slop-code-cleanup/references/no-prose-rules-audit.md",
+  "topic": "技能/清理参考",
+  "decision": "仅索引",
+  "reason": "规则文件去散文流程；与 agent-text-audit 重复，仅参考。"
+ },
+ {
+  "repo": "zzzhangjian/code-distilled",
+  "path": "skills/slop-code-cleanup/references/slop-catalog.md",
+  "url": "https://github.com/zzzhangjian/code-distilled/blob/5d9681e523cbf81b0d70d364408235ab2a91a19d/skills/slop-code-cleanup/references/slop-catalog.md",
+  "topic": "技能/清理参考",
+  "decision": "仅索引",
+  "reason": "12 类 slop 的识别、改法、证据与反例；可作 no-comments 的案例库，但整篇过长，仅索引。"
+ },
+ {
+  "repo": "ythx-101/lauren-tan-ai",
+  "path": ".gitignore",
+  "url": "https://github.com/ythx-101/lauren-tan-ai/blob/ecb1f6a0ec027a4898d8221d94d2e56c241dbc99/.gitignore",
+  "topic": "仓库杂项",
+  "decision": "排除",
+  "reason": "仓库忽略规则，无方法内容。"
+ },
+ {
+  "repo": "ythx-101/lauren-tan-ai",
+  "path": "README.md",
+  "url": "https://github.com/ythx-101/lauren-tan-ai/blob/ecb1f6a0ec027a4898d8221d94d2e56c241dbc99/README.md",
+  "topic": "项目说明",
+  "decision": "仅索引",
+  "reason": "静态站长文说明，二手整理；仓库无仓库级 LICENSE，只做链接引用，不复制正文。"
+ },
+ {
+  "repo": "ythx-101/lauren-tan-ai",
+  "path": "art/bust-points.js",
+  "url": "https://github.com/ythx-101/lauren-tan-ai/blob/ecb1f6a0ec027a4898d8221d94d2e56c241dbc99/art/bust-points.js",
+  "topic": "站点/视觉资产",
+  "decision": "排除",
+  "reason": "星系页胸像点云数据（约 289KB，生成图采样）；静态视觉资产，无方法内容，且无明确再分发许可。"
+ },
+ {
+  "repo": "ythx-101/lauren-tan-ai",
+  "path": "fonts/smiley-sans-subset.woff2",
+  "url": "https://github.com/ythx-101/lauren-tan-ai/blob/ecb1f6a0ec027a4898d8221d94d2e56c241dbc99/fonts/smiley-sans-subset.woff2",
+  "topic": "站点/字体",
+  "decision": "排除",
+  "reason": "第三方字体子集（SIL OFL 1.1）；静态站资源，不随技能分发。"
+ },
+ {
+  "repo": "ythx-101/lauren-tan-ai",
+  "path": "galaxy-data.js",
+  "url": "https://github.com/ythx-101/lauren-tan-ai/blob/ecb1f6a0ec027a4898d8221d94d2e56c241dbc99/galaxy-data.js",
+  "topic": "站点/数据",
+  "decision": "排除",
+  "reason": "星系页数据约 50KB；静态展示资产。"
+ },
+ {
+  "repo": "ythx-101/lauren-tan-ai",
+  "path": "galaxy.html",
+  "url": "https://github.com/ythx-101/lauren-tan-ai/blob/ecb1f6a0ec027a4898d8221d94d2e56c241dbc99/galaxy.html",
+  "topic": "站点/页面",
+  "decision": "排除",
+  "reason": "星系视图页面；站点 UI，不并入。"
+ },
+ {
+  "repo": "ythx-101/lauren-tan-ai",
+  "path": "googlee3faddc48faa9d40.html",
+  "url": "https://github.com/ythx-101/lauren-tan-ai/blob/ecb1f6a0ec027a4898d8221d94d2e56c241dbc99/googlee3faddc48faa9d40.html",
+  "topic": "站点/验证",
+  "decision": "排除",
+  "reason": "站点验证占位文件；无关。"
+ },
+ {
+  "repo": "ythx-101/lauren-tan-ai",
+  "path": "graph-data.js",
+  "url": "https://github.com/ythx-101/lauren-tan-ai/blob/ecb1f6a0ec027a4898d8221d94d2e56c241dbc99/graph-data.js",
+  "topic": "站点/数据",
+  "decision": "排除",
+  "reason": "星云图数据约 106KB；静态展示资产。"
+ },
+ {
+  "repo": "ythx-101/lauren-tan-ai",
+  "path": "graph.html",
+  "url": "https://github.com/ythx-101/lauren-tan-ai/blob/ecb1f6a0ec027a4898d8221d94d2e56c241dbc99/graph.html",
+  "topic": "站点/页面",
+  "decision": "排除",
+  "reason": "星云视图页面；站点 UI，不并入。"
+ },
+ {
+  "repo": "ythx-101/lauren-tan-ai",
+  "path": "index.html",
+  "url": "https://github.com/ythx-101/lauren-tan-ai/blob/ecb1f6a0ec027a4898d8221d94d2e56c241dbc99/index.html",
+  "topic": "站点/页面",
+  "decision": "排除",
+  "reason": "主长文 HTML 约 205KB；静态成品，无仓库级许可，只以 llms-full 作索引，不复制正文。"
+ },
+ {
+  "repo": "ythx-101/lauren-tan-ai",
+  "path": "lib/d3.min.js",
+  "url": "https://github.com/ythx-101/lauren-tan-ai/blob/ecb1f6a0ec027a4898d8221d94d2e56c241dbc99/lib/d3.min.js",
+  "topic": "站点/依赖",
+  "decision": "排除",
+  "reason": "第三方 d3 v7.9.0（ISC）；静态站依赖，不吸收。"
+ },
+ {
+  "repo": "ythx-101/lauren-tan-ai",
+  "path": "llms-full.txt",
+  "url": "https://github.com/ythx-101/lauren-tan-ai/blob/ecb1f6a0ec027a4898d8221d94d2e56c241dbc99/llms-full.txt",
+  "topic": "二手汇编",
+  "decision": "仅索引",
+  "reason": "长文纯文本：99 条原帖索引 + 13 篇第三方解读；二手汇编且无明确再分发许可，只做出处核对，不并入技能文本。"
+ },
+ {
+  "repo": "ythx-101/lauren-tan-ai",
+  "path": "llms.txt",
+  "url": "https://github.com/ythx-101/lauren-tan-ai/blob/ecb1f6a0ec027a4898d8221d94d2e56c241dbc99/llms.txt",
+  "topic": "二手汇编",
+  "decision": "仅索引",
+  "reason": "llms-full 的摘要与入口；声明引用为整理者概括、PR/Token 数字未独立核实。"
+ },
+ {
+  "repo": "ythx-101/lauren-tan-ai",
+  "path": "robots.txt",
+  "url": "https://github.com/ythx-101/lauren-tan-ai/blob/ecb1f6a0ec027a4898d8221d94d2e56c241dbc99/robots.txt",
+  "topic": "站点/爬虫",
+  "decision": "排除",
+  "reason": "站点爬虫规则；无关。"
+ },
+ {
+  "repo": "ythx-101/lauren-tan-ai",
+  "path": "scripts/check_links.py",
+  "url": "https://github.com/ythx-101/lauren-tan-ai/blob/ecb1f6a0ec027a4898d8221d94d2e56c241dbc99/scripts/check_links.py",
+  "topic": "站点/自检",
+  "decision": "排除",
+  "reason": "只检查该静态站的锚点、本地资源与条目数；站点专用，不通用。"
+ },
+ {
+  "repo": "ythx-101/lauren-tan-ai",
+  "path": "sitemap.xml",
+  "url": "https://github.com/ythx-101/lauren-tan-ai/blob/ecb1f6a0ec027a4898d8221d94d2e56c241dbc99/sitemap.xml",
+  "topic": "站点/地图",
+  "decision": "排除",
+  "reason": "站点地图；无关。"
+ }
+]
